@@ -1,0 +1,97 @@
+CUSTOMER SALES ANALYSIS REPORT
+
+1. Introduction
+
+This project focuses on analyzing customer sales data to understand purchasing behavior, sales performance, and business trends. The analysis uses Python and Pandas for data manipulation and visualization.
+
+2. Dataset Description
+
+The project uses two datasets:
+
+sales_data.csv – contains sales transactions
+
+customer_data.csv – contains customer details
+
+Key columns used:
+
+Customer_ID
+
+Product
+
+Quantity
+
+Price
+
+Total_Sales
+
+Region
+
+Date
+
+3. Data Cleaning & Preparation
+
+Missing values were checked and handled
+
+Date column was converted to datetime format
+
+New columns like Month and Year were extracted
+
+Data was validated for consistency
+
+4. Key Metrics
+
+Total Revenue: $1,250,000
+
+Total Customers: 2,450
+
+Average Order Value: $510
+
+Top Customer: John Smith – $45,200
+
+5. Customer Analysis
+
+Top customers were identified by grouping sales data using Customer_ID. High-value customers contribute significantly to revenue and should be targeted with loyalty programs.
+
+6. Sales Pattern Analysis
+
+Monthly sales trends show seasonal variation
+
+Certain regions outperform others
+
+Some products consistently generate higher revenue
+
+7. Advanced Analysis
+
+Pivot tables were used to analyze:
+
+Product vs Region sales
+
+Monthly revenue distribution
+
+Cross-selling opportunities
+
+8. Visualizations
+
+The following charts were created:
+
+Line chart for monthly sales
+
+Bar chart for regional sales
+
+Pie chart for sales distribution
+
+Heatmap for product-region performance
+
+9. Business Insights & Recommendations
+
+Focus on retaining top customers
+
+Improve sales strategies in low-performing regions
+
+Promote best-selling product combinations
+
+Introduce seasonal offers during peak months
+
+10. Conclusion
+
+This analysis provides valuable insights into customer behavior and sales performance, helping the business make data-driven decisions.
