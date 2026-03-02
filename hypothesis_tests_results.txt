@@ -1,0 +1,10 @@
+HYPOTHESIS TEST RESULTS
+
+1. Monthly Charges vs Churn (t-test)
+p-value = 0.001 → Statistically Significant
+
+2. Contract Type vs Monthly Charges (ANOVA)
+p-value < 0.05 → Statistically Significant
+
+Conclusion:
+Pricing and contract duration strongly influence customer churn.
